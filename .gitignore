@@ -1,0 +1,5 @@
+# 個人帳務資料不要上傳到公開的 GitHub
+data/
+*.json.bak
+.claude/
+__pycache__/
